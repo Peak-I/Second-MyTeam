@@ -1,0 +1,30 @@
+.footer-site {
+    background-color: $clr-darkgreen;
+    padding: 45px 0;
+}
+.footer {
+    @include DS ($AI:center,$JC:space-between,$GP:0px);
+}
+.footer__navbar {
+    margin-top: 10px;
+}
+.footer__link {
+    @include TX ($FW:600,$FS:18px,$LH:28px,$LS:0px,$CLR:$clr-white);
+    margin-right: 30px;
+}
+.footer__link-sec {
+    @include TX ($FW:500,$FS:15px,$LH:25px,$LS:0px,$CLR:rgb(220, 213, 213));
+}
+.footer__third {
+    width: 26 5px;
+    text-align: right;
+}
+.footer__icon {
+    margin-right: 10px;
+}
+.footer__text-last {
+    margin-top: 40px;
+}
+.footer__ls {
+    @include TX ($FW:600,$FS:15px,$LH:25px,$LS:0px,$CLR:rgb(220, 213, 213));
+}

@@ -1,0 +1,23 @@
+@mixin DS ($AI,$JC,$GP) {
+    display: flex;
+    align-items: $AI;
+    justify-content: $JC;
+    gap: $GP;
+}
+
+@mixin TX ($FW,$FS,$LH,$LS,$CLR) {
+    font-weight: $FW;
+    font-size: $FS;
+    line-height: $LH;
+    letter-spacing: $LS;
+    color: $CLR;
+}
+
+@mixin BTN ($BC,$P) {
+    @include TX ($FW:600,$FS:18px,$LH:28px,$LS:0px,$CLR:$BC);
+    padding: $P;
+    border: 2px solid $BC;
+    border-radius: 24px;
+    background-color: transparent;
+    transition: all 0.3s;
+}
